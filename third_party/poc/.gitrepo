@@ -1,0 +1,12 @@
+; DO NOT EDIT (unless you know what you are doing)
+;
+; This subdirectory is a git "subrepo", and this file is maintained by the
+; git-subrepo command. See https://github.com/ingydotnet/git-subrepo#readme
+;
+[subrepo]
+	remote = git@github.com:cgrindel/subrepo_poc_upstream.git
+	branch = main
+	commit = 582ecd841ccb486820dc4c57c31118822265f5db
+	parent = 0034b48aaec0302509db49c9173327cab9efad81
+	method = squash
+	cmdver = 0.4.9
