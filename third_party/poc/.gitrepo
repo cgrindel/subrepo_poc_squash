@@ -6,7 +6,7 @@
 [subrepo]
 	remote = git@github.com:cgrindel/subrepo_poc_upstream.git
 	branch = main
-	commit = 582ecd841ccb486820dc4c57c31118822265f5db
-	parent = 0034b48aaec0302509db49c9173327cab9efad81
-	method = squash
+	commit = 0483eb52cf62fbeb3bf2f146f73fc84c4fd99c72
+	parent = 16a39ad3d4697fe0ef60f7b2d445a1cac2308c67
+	method = merge
 	cmdver = 0.4.9
